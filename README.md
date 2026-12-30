@@ -25,3 +25,8 @@ tinggi = float(input("Masukkan tinggi: "))
 luas = 0.5 * tapak * tinggi
 print("Luas segi tiga ialah:", luas)
 ```
+
+
+celsius = float(input("Masukkan suhu dalam Celsius: "))
+fahrenheit = (celsius * 9 / 5) + 32
+print("Suhu dalam Fahrenheit:", fahrenheit)
